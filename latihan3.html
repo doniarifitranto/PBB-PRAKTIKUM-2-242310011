@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 2</title>
+</head>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+    }
+    .navbar {
+        background-color:#1E6FB8;
+        margin: 0;
+        padding: 14px;
+    }
+    .logo  {
+        width: 60px;
+    }
+    .menu {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    .menu li a {
+        font-family: Arial, Helvetica, sans-serif;
+        text-decoration: none;
+        color: white;
+        padding: 10px;
+        display: inline-block;
+        font-size: 20px;
+    }
+    .menu li a:hover {
+        background-color: rgb(91, 189, 224);
+        color: white;
+    }
+    .quote-container {
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        height: 50vh;
+        background-color: lightblue;
+    }
+    .quote {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-style: italic;
+        font-size: 50px;
+        font-weight:normal;
+    }
+    .article-container {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin: 5px;
+        padding: 15px;
+    }
+    .card {
+        position: relative;
+        width: 500px;
+        border: 1px solid blue;
+        padding: 10px;
+    }
+    .card img {
+        width: 100%;
+        object-fit: cover;
+        height: 300px;
+    }
+    .time {
+        position: absolute;
+        bottom: 10px;
+        right: 10px;
+        color: gray;
+        font-size: 14px;
+    }
+    footer {
+        text-align: center;
+    }
+    .btn {
+        display: inline-block;
+        padding: 5px 30px;
+        border: 1px solid rgb(91, 189, 224);
+        text-decoration: none;
+        color: rgb(91, 189, 224);
+    }
+    .btn:hover {
+        background-color: rgb(91, 189, 224);
+        color: white;
+    }
+</style>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <ul class="menu">
+                    <li><img class="logo" src="/assets/LOGO_IBIK (1).png (1).png" alt=""></li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="/portfolio/portfolio.html">Profile</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="quote-container">
+            <h1 class="quote">
+                <span>"The purpose</span>
+                <span>of our lives</span>
+                <span>is to be happy"</span>
+                <span>- Dalai Lama -</span>
+            </h1>
+        </div>
+    </section>
+    <div class="article-container">
+        <article class="card">
+            <img src="/assets/atomic.jpeg" alt="">
+            <p>
+                An atom is the smallest unit of ordinary matter that
+                forms a chemical element. Every solid, liquid, gas,
+                and plasma is composed of neutral or ionized
+                atoms
+            </p>
+            <a href="/latihan1.html" class="btn">View</a>
+            <span class="time">9 mins</span>
+        </article>
+        <article class="card">
+            <img src="/assets/animal.webp" alt="">
+            <p>
+                World Wildlife Fund is committed to
+                endangered species protection. See how we are
+                ensuring that the world our children inherit will
+                be home to the same. Learn more about this work
+            </p>
+            <a href="/latihan2.html" class="btn">View</a>
+            <span class="time">9 mins</span>
+        </article>
+    </div>
+    <footer>
+        <p>Copyright &copy; Doni Arifitranto 2022</p>
+    </footer>
+</body>
+</html>
